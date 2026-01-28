@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="btn">Click Me</button>
+<p id="text"></p>
+
+<script>
+document.getElementById("btn").addEventListener("click", function () {
+  document.getElementById("text").innerHTML = "Button Clicked!";
+});
+</script>
+
+</body>
+</html>
+
+
+<div id="box" style="width:200px;height:100px;background:lightblue;">
+  Hover Me
+</div>
+
+<script>
+const box = document.getElementById("box");
+
+box.addEventListener("mouseover", () => {
+  box.style.background = "orange";
+});
+
+box.addEventListener("mouseout", () => {
+  box.style.background = "lightblue";
+});
+</script>
+
+
+<input type="text" id="input" placeholder="Type something">
+<p id="output"></p>
+
+<script>
+document.getElementById("input").addEventListener("keydown", function (event) {
+  document.getElementById("output").innerHTML =
+    "Key Pressed: " + event.key;
+});
+</script>
+
+
+<form id="myForm">
+  <input type="text" placeholder="Enter name">
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+document.getElementById("myForm").addEventListener("submit", function (e) {
+  e.preventDefault(); // stop page refresh
+  alert("Form Submitted!");
+});
+</script>
+
+
+<button id="multi">Click or Hover</button>
+
+<script>
+const btn = document.getElementById("multi");
+
+btn.addEventListener("click", () => {
+  alert("Clicked!");
+});
+
+btn.addEventListener("mouseenter", () => {
+  btn.style.backgroundColor = "green";
+});
+</script>
